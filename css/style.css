@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+article{
+    background-color: rgb(244, 218, 169);
+}
+
+
+nav{
+    background-color: rgb(69, 58, 46);
+    color: black;
+}
+
+#logo{
+    display: inline-block;
+    margin-bottom: 0px;
+    height: 140px;
+
+}
+
+.table{
+    background-color: rgb(196, 175, 134);
+}
+
+
+
+.piePagina{
+   width: 100%;
+   height: 20px;
+   background: rgb(137, 123, 104);
+   color: white;
+   bottom: 0;
+   position: fixed;
+   left: 0;
+}
+
+
+.about{
+    background-color:rgb(244, 218, 169);
+    width: 100%;
+    height: 70vh;
+    padding-top: 110px;
+}
+.about .conten-about{
+    margin-left: 2%;
+    margin-right: 2%;
+    width: 96%;
+}
+.conten-about{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+	
+}
+.conten-about-know{
+    width: 100%;
+    height: 50vh;
+    padding: 2rem;
+    background-color: rgba(192, 171, 152, 0.433);
+    border-radius: 10px;
+    box-shadow: 0px 0px 25px 12px rgba(50, 37, 30, 0.375);
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    transition: all .5s ease;
+    cursor: pointer;
+}
+
+.conten-about-know img{
+    width: 5rem;
+    margin-bottom: .5rem;
+    transition: all .5s ease;
+}
+.conten-about-know h2{
+    font-size: 1.5rem;
+    letter-spacing: .1rem;
+    transition: all .3s ease;
+}
+.conten-about-know .text-about{
+    text-align: justify;
+    display: none;
+    transition: all 1s ease;
+}
+.conten-about-know .view{
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+    color: #080808;
+    transition: all .5s ease;
+}
+.conten-about-know .view i{
+    margin-left: .5rem;
+}
+.conten-about-know:hover .view{
+    display: none;
+}
+.conten-about-know:hover{
+    background-color: rgb(59, 50, 38) ;
+}
+.conten-about-know:hover .text-about{
+    display: flex;
+    transform: translateY(-2rem);
+}
+.conten-about-know:hover img{
+    transform: translateY(-4rem);
+}
+
+.conten-about-know:hover h2{
+    transform: translateY(-4rem);
+}
+.conten-about-know:hover .text-about{
+    transform: translateY(-1rem);
+}
