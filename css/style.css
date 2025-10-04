@@ -114,3 +114,9 @@ nav{
 .conten-about-know:hover .text-about{
     transform: translateY(-1rem);
 }
+
+
+.video {
+  text-align: center;
+}
+
